@@ -144,7 +144,64 @@ CVE-2014-9718(DoS) https://www.cvedetails.com/cve/CVE-2014-9718/
 
 ## 2015
 
-(WIP)
+CVE-2015-1779(DoS) https://www.cvedetails.com/cve/CVE-2015-1779/
+
+CVE-2015-3209(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2015-3209/
+
+CVE-2015-3214(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2015-3214/
+
+CVE-2015-3456(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2015-3456/
+
+CVE-2015-4037(DoS) https://www.cvedetails.com/cve/CVE-2015-4037/
+
+CVE-2015-4106(DoS,+Priv,+Info) https://www.cvedetails.com/cve/CVE-2015-4106/
+
+CVE-2015-5154(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2015-5154/
+
+CVE-2015-5158(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2015-5158/
+
+CVE-2015-5225(DoS,Exec Code,Overflow,Mem.Corr.) https://www.cvedetails.com/cve/CVE-2015-5225/
+
+CVE-2015-5279(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2015-5279/
+
+CVE-2015-6855(DoS) https://www.cvedetails.com/cve/CVE-2015-6855/
+
+CVE-2015-7295(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2015-7295/
+
+CVE-2015-7504(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2015-7504/
+
+CVE-2015-7512(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2015-7512/
+
+CVE-2015-8345(DoS) https://www.cvedetails.com/cve/CVE-2015-8345/
+
+CVE-2015-8504(DoS) https://www.cvedetails.com/cve/CVE-2015-8504/
+
+CVE-2015-8556(+Priv?) https://www.cvedetails.com/cve/CVE-2015-8556/
+
+CVE-2015-8558(DoS) https://www.cvedetails.com/cve/CVE-2015-8558/
+
+CVE-2015-8567(DoS) https://www.cvedetails.com/cve/CVE-2015-8567/
+
+CVE-2015-8568(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2015-8568/
+
+CVE-2015-8613(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2015-8613/
+
+CVE-2015-8619(DoS) https://www.cvedetails.com/cve/CVE-2015-8619/
+
+CVE-2015-8666(Overflow) https://www.cvedetails.com/cve/CVE-2015-8666/
+
+CVE-2015-8701(DoS) https://www.cvedetails.com/cve/CVE-2015-8701/
+
+CVE-2015-8743(Mem.Corr.) https://www.cvedetails.com/cve/CVE-2015-8743/
+
+CVE-2015-8744(DoS) https://www.cvedetails.com/cve/CVE-2015-8744/
+
+CVE-2015-8745(DoS) https://www.cvedetails.com/cve/CVE-2015-8745/
+
+CVE-2015-8817(DoS) https://www.cvedetails.com/cve/CVE-2015-8817/
+
+CVE-2015-8818(DoS) https://www.cvedetails.com/cve/CVE-2015-8818/
+
 
 ## 2016
 
