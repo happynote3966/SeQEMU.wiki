@@ -38,7 +38,9 @@ CVE-2011-4111(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2011-41
 ## 2012
 
 CVE-2012-2652(Affect Host?) https://www.cvedetails.com/cve/CVE-2012-2652/
+
 CVE-2012-3515(+Priv) https://www.cvedetails.com/cve/CVE-2012-3515/
+
 CVE-2012-6075(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2012-6075/
 
 ## 2013
@@ -48,25 +50,45 @@ CVE-2012-6075(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2012-60
 ## 2014
 
 CVE-2014-0142(DoS) https://www.cvedetails.com/cve/CVE-2014-0142/
+
 CVE-2014-0143(DoS,Overflow,Mem.Corr.) https://www.cvedetails.com/cve/CVE-2014-0143/
+
 CVE-2014-0145(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2014-0145/
+
 CVE-2014-0146(DoS) https://www.cvedetails.com/cve/CVE-2014-0146/
+
 CVE-2014-0150(Exec Code, Overflow) https://www.cvedetails.com/cve/CVE-2014-0150/
+
 CVE-2014-0182(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2014-0182/
+
 CVE-2014-0222(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2014-0222/
+
 CVE-2014-0223(DoS,Exec Code, Overflow) https://www.cvedetails.com/cve/CVE-2014-0223/
+
 CVE-2014-2894(Exec Code, Mem.Corr) https://www.cvedetails.com/cve/CVE-2014-2894/
+
 CVE-2014-3461(Exec Code, Overflow) https://www.cvedetails.com/cve/CVE-2014-3461/
+
 CVE-2014-3471(DoS) https://www.cvedetails.com/cve/CVE-2014-3471/
+
 CVE-2014-3615(+Info) https://www.cvedetails.com/cve/CVE-2014-3615/
+
 CVE-2014-3640(DoS) https://www.cvedetails.com/cve/CVE-2014-3640/
+
 CVE-2014-3689(+Priv) https://www.cvedetails.com/cve/CVE-2014-3689/
+
 CVE-2014-5263(DoS,Overflow,+Priv,Mem.Corr.) https://www.cvedetails.com/cve/CVE-2014-5263/
+
 CVE-2014-5388(Overflow,Mem.Corr.,+Info) https://www.cvedetails.com/cve/CVE-2014-5388/
+
 CVE-2014-7815(DoS) https://www.cvedetails.com/cve/CVE-2014-7815/
+
 CVE-2014-7840(Exec Code) https://www.cvedetails.com/cve/CVE-2014-7840/
+
 CVE-2014-8106(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2014-8106/
+
 CVE-2014-9718(DoS) https://www.cvedetails.com/cve/CVE-2014-9718/
+
 
 ## 2015
 
@@ -81,7 +103,11 @@ CVE-2014-9718(DoS) https://www.cvedetails.com/cve/CVE-2014-9718/
 (WIP)
 
 ## 2018
+
 CVE-2018-5683(DoS) https://www.cvedetails.com/cve/CVE-2018-5683/
+
 CVE-2018-7550(Exec Code) https://www.cvedetails.com/cve/CVE-2018-7550/
+
 CVE-2018-7858(DoS) https://www.cvedetails.com/cve/CVE-2018-7858/
+
 (forever WIP)
