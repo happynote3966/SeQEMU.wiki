@@ -162,4 +162,4 @@ CVE-2018-7550(Exec Code) https://www.cvedetails.com/cve/CVE-2018-7550/
 
 CVE-2018-7858(DoS) https://www.cvedetails.com/cve/CVE-2018-7858/
 
-(forever WIP)
+(WIP forever)
