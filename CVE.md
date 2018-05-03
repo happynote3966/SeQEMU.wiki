@@ -52,7 +52,52 @@ CVE-2012-6075(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2012-60
 
 ## 2013
 
-(WIP)
+CVE-2013-2007(Affect Host?) https://www.cvedetails.com/cve/CVE-2013-2007/
+
+CVE-2013-4148(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4148/
+
+CVE-2013-4149(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4149/
+
+CVE-2013-4150(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4150/
+
+CVE-2013-4151(Exec Code) https://www.cvedetails.com/cve/CVE-2013-4151/
+
+CVE-2013-4344(Overflow,+Priv) https://www.cvedetails.com/cve/CVE-2013-4344/
+
+CVE-2013-4375(DoS) https://www.cvedetails.com/cve/CVE-2013-4375/
+
+CVE-2013-4377(DoS) https://www.cvedetails.com/cve/CVE-2013-4377/
+
+CVE-2013-4526(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4526/
+
+CVE-2013-4527(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4527/
+
+CVE-2013-4529(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4529/
+
+CVE-2013-4530(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4530/
+
+CVE-2013-4531(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4531/
+
+CVE-2013-4533(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4533/
+
+CVE-2013-4534(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4534/
+
+CVE-2013-4537(Exec Code) https://www.cvedetails.com/cve/CVE-2013-4537/
+
+CVE-2013-4538(DoS,Exec Code,Overflow,Mem.Corr.) https://www.cvedetails.com/cve/CVE-2013-4538/
+
+CVE-2013-4539(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4539/
+
+CVE-2013-4540(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4540/
+
+CVE-2013-4541(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4541/
+
+CVE-2013-4542(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2013-4542/
+
+CVE-2013-4544(DoS,Exec Code) https://www.cvedetails.com/cve/CVE-2013-4544/
+
+CVE-2013-6399(Exec Code) https://www.cvedetails.com/cve/CVE-2013-6399/
+
 
 ## 2014
 
