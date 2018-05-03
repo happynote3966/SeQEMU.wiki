@@ -28,12 +28,19 @@ CVE-2010-0297(DoS,Exec Code, Overflow) https://www.cvedetails.com/cve/CVE-2010-0
 ## 2011
 
 CVE-2011-0011(Bypass) https://www.cvedetails.com/cve/CVE-2011-0011/
+
 CVE-2011-1750(DoS,Overflow,+Priv) https://www.cvedetails.com/cve/CVE-2011-1750/
+
 CVE-2011-1751(DoS, Exec Code) https://www.cvedetails.com/cve/CVE-2011-1751/
+
 CVE-2011-2212(DoS,Overflow,+Priv) https://www.cvedetails.com/cve/CVE-2011-2212/
+
 CVE-2011-2527(Affect Host) https://www.cvedetails.com/cve/CVE-2011-2527/
+
 CVE-2011-3346(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2011-3346/
+
 CVE-2011-4111(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2011-4111/
+
 
 ## 2012
 
