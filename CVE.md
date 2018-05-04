@@ -205,7 +205,93 @@ CVE-2015-8818(DoS) https://www.cvedetails.com/cve/CVE-2015-8818/
 
 ## 2016
 
-(WIP)
+CVE-2016-1658(DoS,Exec Code) https://www.cvedetails.com/cve/CVE-2016-1568/
+CVE-2016-1714(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2016-1714/
+CVE-2016-1922(DoS) https://www.cvedetails.com/cve/CVE-2016-1922/
+CVE-2016-1981(DoS) https://www.cvedetails.com/cve/CVE-2016-1981/
+CVE-2016-2197(DoS) https://www.cvedetails.com/cve/CVE-2016-2197/
+CVE-2016-2198(DoS) https://www.cvedetails.com/cve/CVE-2016-2198/
+CVE-2016-2391(DoS) https://www.cvedetails.com/cve/CVE-2016-2391/
+CVE-2016-2392(DoS) https://www.cvedetails.com/cve/CVE-2016-2392/
+CVE-2016-2538(DoS,Overflow,+Info) https://www.cvedetails.com/cve/CVE-2016-2538/
+CVE-2016-2841(DoS) https://www.cvedetails.com/cve/CVE-2016-2841/
+CVE-2016-2857(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2016-2857/
+CVE-2016-2858(DoS,Overflow,Mem.Corr.) https://www.cvedetails.com/cve/CVE-2016-2858/
+CVE-2016-3710(Exec Code) https://www.cvedetails.com/cve/CVE-2016-3710/
+CVE-2016-3712(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2016-3712/
+CVE-2016-4001(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2016-4001/
+CVE-2016-4002(DoS,Exec Code,Overflow,Mem.Corr.) https://www.cvedetails.com/cve/CVE-2016-4002/
+CVE-2016-4020(+Info) https://www.cvedetails.com/cve/CVE-2016-4020/
+CVE-2016-4037(DoS) https://www.cvedetails.com/cve/CVE-2016-4037/
+CVE-2016-4439(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2016-4439/
+CVE-2016-4441(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2016-4441/
+CVE-2016-4453(DoS) https://www.cvedetails.com/cve/CVE-2016-4453/
+CVE-2016-4454(DoS,Overflow,+Info) https://www.cvedetails.com/cve/CVE-2016-4454/
+CVE-2016-4952(DoS) https://www.cvedetails.com/cve/CVE-2016-4952/
+CVE-2016-4964(DoS) https://www.cvedetails.com/cve/CVE-2016-4964/
+CVE-2016-5105(+Info) https://www.cvedetails.com/cve/CVE-2016-5105/
+CVE-2016-5106(DoS) https://www.cvedetails.com/cve/CVE-2016-5106/
+CVE-2016-5107(DoS) https://www.cvedetails.com/cve/CVE-2016-5107/
+CVE-2016-5126(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2016-5126/
+CVE-2016-5238(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2016-5238/
+CVE-2016-5337(+Info) https://www.cvedetails.com/cve/CVE-2016-5337/
+CVE-2016-5338(DoS,Exec Code) https://www.cvedetails.com/cve/CVE-2016-5338/
+CVE-2016-5403(DoS) https://www.cvedetails.com/cve/CVE-2016-5403/
+CVE-2016-6531(DoS,Exec Code) https://www.cvedetails.com/cve/CVE-2016-6351/
+CVE-2016-6490(DoS) https://www.cvedetails.com/cve/CVE-2016-6490/
+CVE-2016-6833(DoS) https://www.cvedetails.com/cve/CVE-2016-6833/
+CVE-2016-6834(DoS) https://www.cvedetails.com/cve/CVE-2016-6834/
+CVE-2016-6835(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2016-6835/
+CVE-2016-6836(+Info) https://www.cvedetails.com/cve/CVE-2016-6836/
+CVE-2016-6888(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2016-6888/
+CVE-2016-7116(Dir.Trav.) https://www.cvedetails.com/cve/CVE-2016-7116/
+CVE-2016-7155(DoS) https://www.cvedetails.com/cve/CVE-2016-7155/
+CVE-2016-7156(DoS) https://www.cvedetails.com/cve/CVE-2016-7156/
+CVE-2016-7157(DoS) https://www.cvedetails.com/cve/CVE-2016-7157/
+CVE-2016-7161(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2016-7161/
+CVE-2016-7170(DoS) https://www.cvedetails.com/cve/CVE-2016-7170/
+CVE-2016-7421(DoS) https://www.cvedetails.com/cve/CVE-2016-7421/
+CVE-2016-7422(DoS) https://www.cvedetails.com/cve/CVE-2016-7422/
+CVE-2016-7423(DoS) https://www.cvedetails.com/cve/CVE-2016-7423/
+CVE-2016-7466(DoS) https://www.cvedetails.com/cve/CVE-2016-7466/
+CVE-2016-7907(DoS) https://www.cvedetails.com/cve/CVE-2016-7907/
+CVE-2016-7908(DoS) https://www.cvedetails.com/cve/CVE-2016-7908/
+CVE-2016-7909(DoS) https://www.cvedetails.com/cve/CVE-2016-7909/
+CVE-2016-7994(DoS) https://www.cvedetails.com/cve/CVE-2016-7994/
+CVE-2016-7995(DoS) https://www.cvedetails.com/cve/CVE-2016-7995/
+CVE-2016-8576(DoS) https://www.cvedetails.com/cve/CVE-2016-8576/
+CVE-2016-8577(DoS) https://www.cvedetails.com/cve/CVE-2016-8577/
+CVE-2016-8578(DoS) https://www.cvedetails.com/cve/CVE-2016-8578/
+CVE-2016-8667(DoS) https://www.cvedetails.com/cve/CVE-2016-8667/
+CVE-2016-8668(DoS) https://www.cvedetails.com/cve/CVE-2016-8668/
+CVE-2016-8669(DoS) https://www.cvedetails.com/cve/CVE-2016-8669/
+CVE-2016-8909(DoS) https://www.cvedetails.com/cve/CVE-2016-8909/
+CVE-2016-8910(DoS) https://www.cvedetails.com/cve/CVE-2016-8910/
+CVE-2016-9101(DoS) https://www.cvedetails.com/cve/CVE-2016-9101/
+CVE-2016-9102(DoS) https://www.cvedetails.com/cve/CVE-2016-9102/
+CVE-2016-9103(Overflow,+Info) https://www.cvedetails.com/cve/CVE-2016-9103/
+CVE-2016-9104(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2016-9104/
+CVE-2016-9105(DoS) https://www.cvedetails.com/cve/CVE-2016-9105/
+CVE-2016-9106(DoS) https://www.cvedetails.com/cve/CVE-2016-9106/
+CVE-2016-9381(+Priv) https://www.cvedetails.com/cve/CVE-2016-9381/
+CVE-2016-9776(DoS) https://www.cvedetails.com/cve/CVE-2016-9776/
+CVE-2016-9845(+Info) https://www.cvedetails.com/cve/CVE-2016-9845/
+CVE-2016-9846(Overflow) https://www.cvedetails.com/cve/CVE-2016-9846/
+CVE-2016-9907(DoS) https://www.cvedetails.com/cve/CVE-2016-9907/
+CVE-2016-9908(+Info) https://www.cvedetails.com/cve/CVE-2016-9908/
+CVE-2016-9911(DoS) https://www.cvedetails.com/cve/CVE-2016-9911/
+CVE-2016-9912(DoS) https://www.cvedetails.com/cve/CVE-2016-9912/
+CVE-2016-9913(DoS) https://www.cvedetails.com/cve/CVE-2016-9913/
+CVE-2016-9914(DoS) https://www.cvedetails.com/cve/CVE-2016-9914/
+CVE-2016-9915(DoS) https://www.cvedetails.com/cve/CVE-2016-9915/
+CVE-2016-9916(DoS) https://www.cvedetails.com/cve/CVE-2016-9916/
+CVE-2016-9921(DoS) https://www.cvedetails.com/cve/CVE-2016-9921/
+CVE-2016-9922(DoS) https://www.cvedetails.com/cve/CVE-2016-9922/
+CVE-2016-9923(DoS) https://www.cvedetails.com/cve/CVE-2016-9923/
+CVE-2016-10028(DoS) https://www.cvedetails.com/cve/CVE-2016-10028/
+CVE-2016-10029(DoS) https://www.cvedetails.com/cve/CVE-2016-10029/
+CVE-2016-10155(DoS) https://www.cvedetails.com/cve/CVE-2016-10155/
+
 
 ## 2017
 
