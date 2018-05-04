@@ -381,54 +381,103 @@ CVE-2016-10155(DoS) https://www.cvedetails.com/cve/CVE-2016-10155/
 ## 2017
 
 CVE-2017-5525(DoS) https://www.cvedetails.com/cve/CVE-2017-5525/
+
 CVE-2017-5526(DoS) https://www.cvedetails.com/cve/CVE-2017-5526/
+
 CVE-2017-5552(DoS) https://www.cvedetails.com/cve/CVE-2017-5552/
+
 CVE-2017-5578(DoS) https://www.cvedetails.com/cve/CVE-2017-5578/
+
 CVE-2017-5579(DoS) https://www.cvedetails.com/cve/CVE-2017-5579/
+
 CVE-2017-5667(DoS,Exec Code) https://www.cvedetails.com/cve/CVE-2017-5667/
+
 CVE-2017-5856(DoS) https://www.cvedetails.com/cve/CVE-2017-5856/
+
 CVE-2017-5857(DoS) https://www.cvedetails.com/cve/CVE-2017-5857/
+
 CVE-2017-5898(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2017-5898/
+
 CVE-2017-5931(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2017-5931/
+
 CVE-2017-5957(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2017-5957/
+
 CVE-2017-5973(DoS) https://www.cvedetails.com/cve/CVE-2017-5973/
+
 CVE-2017-5987(DoS) https://www.cvedetails.com/cve/CVE-2017-5987/
+
 CVE-2017-6058(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2017-6058/
+
 CVE-2017-6505(DoS) https://www.cvedetails.com/cve/CVE-2017-6505/
+
 CVE-2017-7377(DoS) https://www.cvedetails.com/cve/CVE-2017-7377/
+
 CVE-2017-7493(+Priv?) https://www.cvedetails.com/cve/CVE-2017-7493/
+
 CVE-2017-7718(DoS) https://www.cvedetails.com/cve/CVE-2017-7718/
+
 CVE-2017-7980(DoS,Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2017-7980/
+
 CVE-2017-8086(DoS) https://www.cvedetails.com/cve/CVE-2017-8086/
+
 CVE-2017-8112(DoS) https://www.cvedetails.com/cve/CVE-2017-8112/
+
 CVE-2017-8284(+Priv) https://www.cvedetails.com/cve/CVE-2017-8284/
+
 CVE-2017-8309(DoS) https://www.cvedetails.com/cve/CVE-2017-8309/
+
 CVE-2017-8379(DoS) https://www.cvedetails.com/cve/CVE-2017-8379/
+
 CVE-2017-8380(Overflow) https://www.cvedetails.com/cve/CVE-2017-8380/
+
 CVE-2017-9060(DoS) https://www.cvedetails.com/cve/CVE-2017-9060/
+
 CVE-2017-9310(DoS) https://www.cvedetails.com/cve/CVE-2017-9310/
+
 CVE-2017-9330(DoS) https://www.cvedetails.com/cve/CVE-2017-9330/
+
 CVE-2017-9373(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2017-9373/
+
 CVE-2017-9374(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2017-9374/
+
 CVE-2017-9375(DoS) https://www.cvedetails.com/cve/CVE-2017-9375/
+
 CVE-2017-9503(DoS) https://www.cvedetails.com/cve/CVE-2017-9503/
+
 CVE-2017-9524(DoS) https://www.cvedetails.com/cve/CVE-2017-9524/
+
 CVE-2017-10664(DoS) https://www.cvedetails.com/cve/CVE-2017-10664/
+
 CVE-2017-10806(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2017-10806/
+
 CVE-2017-11334(DoS) https://www.cvedetails.com/cve/CVE-2017-11334/
+
 CVE-2017-11434(DoS) https://www.cvedetails.com/cve/CVE-2017-11434/
+
 CVE-2017-12809(DoS) https://www.cvedetails.com/cve/CVE-2017-12809/
+
 CVE-2017-13672(DoS) https://www.cvedetails.com/cve/CVE-2017-13672/
+
 CVE-2017-13673(DoS) https://www.cvedetails.com/cve/CVE-2017-13673/
+
 CVE-2017-13711(DoS) https://www.cvedetails.com/cve/CVE-2017-13711/
+
 CVE-2017-14167(Exec Code,Overflow) https://www.cvedetails.com/cve/CVE-2017-14167/
+
 CVE-2017-15038(+Info) https://www.cvedetails.com/cve/CVE-2017-15038/
+
 CVE-2017-15124(DoS) https://www.cvedetails.com/cve/CVE-2017-15124/
+
 CVE-2017-15268(Memory Leak) https://www.cvedetails.com/cve/CVE-2017-15268/
+
 CVE-2017-15289(DoS) https://www.cvedetails.com/cve/CVE-2017-15289/
+
 CVE-2017-16845(OOB Access) https://www.cvedetails.com/cve/CVE-2017-16845/
+
 CVE-2017-17381(DoS) https://www.cvedetails.com/cve/CVE-2017-17381/
+
 CVE-2017-18030(DoS) https://www.cvedetails.com/cve/CVE-2017-18030/
+
 CVE-2017-18043(DoS,Overflow) https://www.cvedetails.com/cve/CVE-2017-18043/
 
 
